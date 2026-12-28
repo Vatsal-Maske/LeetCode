@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/Vatsal-Maske/LeetCode/tree/master/2187-minimum-time-to-complete-trips) |
 | [2643-row-with-maximum-ones](https://github.com/Vatsal-Maske/LeetCode/tree/master/2643-row-with-maximum-ones) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Vatsal-Maske/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vatsal-Maske/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Vatsal-Maske/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0713-subarray-product-less-than-k](https://github.com/Vatsal-Maske/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Vatsal-Maske/LeetCode/tree/master/0724-find-pivot-index) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vatsal-Maske/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
